@@ -1,0 +1,1 @@
+.hero,.split{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}.hero{align-items:center}.hero img{border-radius:18px}.form-panel{max-width:650px}ul,ol{padding-left:24px}li+li{margin-top:5px}@media(max-width:700px){.hero,.split{grid-template-columns:1fr}}
